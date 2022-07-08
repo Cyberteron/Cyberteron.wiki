@@ -1,4 +1,4 @@
-Welcome to the Cyberteron wiki!
+![AIRAVAT]![AIRAVAT](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn.dribbble.com%2Fusers%2F1959710%2Fscreenshots%2F4491073%2Felephent1.jpg&imgrefurl=https%3A%2F%2Fdribbble.com%2Fshots%2F4491073-white-Elephant-mascot-logo&tbnid=rbHAf67hByzFAM&vet=12ahUKEwjN1M7Jv-j4AhX6hNgFHYvsA1AQMygkegUIARCtAg..i&docid=gY9MhlcNkhsJHM&w=800&h=600&q=white%20elephant%20logo&client=ms-android-xiaomi-rev1&ved=2ahUKEwjN1M7Jv-j4AhX6hNgFHYvsA1AQMygkegUIARCtAg)Welcome to the Cyberteron wiki!
 
 AIRAVAT![AIRAVAT](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn5.vectorstock.com%2Fi%2F1000x1000%2F93%2F04%2Felephant-king-mascot-logo-black-and-white-version-vector-35579304.jpg&imgrefurl=https%3A%2F%2Fwww.vectorstock.com%2Froyalty-free-vector%2Felephant-king-mascot-logo-black-and-white-version-vector-35579304&tbnid=c2avvgy5I9_yvM&vet=12ahUKEwjN1M7Jv-j4AhX6hNgFHYvsA1AQMygXegUIARCJAg..i&docid=_4bW8cM4TPuntM&w=1000&h=1080&q=white%20elephant%20logo&client=ms-android-xiaomi-rev1&ved=2ahUKEwjN1M7Jv-j4AhX6hNgFHYvsA1AQMygXegUIARCJAg)
 
